@@ -1,6 +1,6 @@
-# Tablas de controles y matriz de riesgos — Hospital General "HG-Durán"
+# Tablas de controles y matriz de riesgos — Hospital General Dr. Enrique Ortega Moreira de Durán
 
-> **Modelo académico, no representa la red real.** En `Origen`, 🟣 indica un escenario generado. Las valoraciones (probabilidad, impacto, nivel, tratamiento, plazo y prioridad) son ⚪ juicio del analista.
+> **Modelo académico, no representa la red real.** Los datos internos son ficticios y no describen la situación real del hospital. En `Origen`, 🟣 indica un escenario generado. Las valoraciones (probabilidad, impacto, nivel, tratamiento, plazo y prioridad) son ⚪ juicio del analista.
 
 Contenido relacionado: [informe, Secciones 4.2 y 4.3](../documento/INFORME_AVANCE_01.md) · [inventario de activos](inventario-activos-cia.csv) · [tabla en CSV](tabla-relacional-controles.csv) · [matriz en CSV](matriz-riesgos.csv)
 
@@ -42,7 +42,7 @@ Incluye los cuatro riesgos críticos (`R-01` a `R-04`) y los dos altos de impact
 
 ## 2. Amenazas internas y externas (3.1)
 
-| # | Amenaza | Tipo | Aplicación a "HG-Durán" |
+| # | Amenaza | Tipo | Aplicación al Hospital de Durán |
 | :-: | --- | --- | --- |
 | 1 | Malware (*ransomware*) | Externa/Mixta | Cifrado de la BD clínica (`ACT-07`) o de las PCs (`ACT-01`), con parálisis de la atención. |
 | 2 | Phishing | Externa | Suplantación del MSP o de soporte para robar credenciales (`ACT-12`). |
@@ -142,22 +142,24 @@ No existen datos históricos del hospital; los valores se estiman a partir de la
 
 **Criterios:** (1) nivel `NR`; (2) impacto en la operación asistencial y en la protección de datos (LOPDP); (3) costo y esfuerzo, adelantando las medidas rápidas y baratas.
 
-| Orden | Riesgo (`NR`) | Por qué va en esta posición |
-| :-: | --- | --- |
-| 1 | `R-01` (20) | Máximo nivel y puede detener toda la atención. |
-| 2 | `R-02` (20) | Mismo nivel; el MFA es barato y protege todos los accesos. |
-| 3 | `R-03` (16) | Se resuelve con funciones del directorio y complementa a `R-02`. |
-| 4 | `R-04` (16) | Expuesto a internet; corregir código requiere más esfuerzo que `R-03`. |
-| 5 | `R-06` (15) | Se adelanta a `R-05`: el bloqueo de sesión casi no tiene costo. |
-| 6 | `R-05` (15) | Mismo nivel, pero exige cambios controlados en la base y el código. |
-| 7 | `R-07` (12) | El más probable de los riesgos de nivel 12. |
-| 8 | `R-08` (12) | Reconfigurar la Wi-Fi es rápido y cierra una entrada a la LAN. |
-| 9 | `R-09` (12) | Cifrar tablets y probar copias requiere poca inversión. |
-| 10 | `R-10` (12) | Segmentar la red exige diseño y ventanas sin cortar la atención. |
-| 11 | `R-11` (9) | Impacto administrativo; se corrige con un procedimiento. |
-| 12 | `R-12` (8) | Frecuente, pero de impacto menor y corregible. |
-| 13 | `R-13` (8) | Poco probable; se transfiere al renovar el contrato. |
-| 14 | `R-14` (4) | Bajo y sobre una red aún no implementada; se acepta. |
+Requieren **atención inmediata** `R-01`, `R-02`, `R-03`, `R-04` y `R-06`. Los demás se gestionan en plazos posteriores con controles preventivos, correctivos o de monitoreo, según la última columna.
+
+| Orden | Riesgo (`NR`) | Por qué va en esta posición | Tipo de control |
+| :-: | --- | --- | --- |
+| 1 | `R-01` (20) | Máximo nivel y puede detener toda la atención. | Preventivo y correctivo |
+| 2 | `R-02` (20) | Mismo nivel; el MFA es barato y protege todos los accesos. | Preventivo |
+| 3 | `R-03` (16) | Se resuelve con funciones del directorio y complementa a `R-02`. | Preventivo y de monitoreo |
+| 4 | `R-04` (16) | Expuesto a internet; corregir código requiere más esfuerzo que `R-03`. | Preventivo y correctivo |
+| 5 | `R-06` (15) | Se adelanta a `R-05`: el bloqueo de sesión casi no tiene costo. | Preventivo y de monitoreo |
+| 6 | `R-05` (15) | Mismo nivel, pero exige cambios controlados en la base y el código. | Preventivo y de monitoreo |
+| 7 | `R-07` (12) | El más probable de los riesgos de nivel 12. | Preventivo y correctivo |
+| 8 | `R-08` (12) | Reconfigurar la Wi-Fi es rápido y cierra una entrada a la LAN. | Preventivo |
+| 9 | `R-09` (12) | Cifrar tablets y probar copias requiere poca inversión. | Preventivo y correctivo |
+| 10 | `R-10` (12) | Segmentar la red exige diseño y ventanas sin cortar la atención. | Preventivo y de monitoreo |
+| 11 | `R-11` (9) | Impacto administrativo; se corrige con un procedimiento. | Preventivo |
+| 12 | `R-12` (8) | Frecuente, pero de impacto menor y corregible. | Preventivo y correctivo |
+| 13 | `R-13` (8) | Poco probable; se transfiere al renovar el contrato. | Correctivo y de monitoreo |
+| 14 | `R-14` (4) | Bajo y sobre una red aún no implementada; se acepta. | De monitoreo |
 
 ### Hoja de ruta
 

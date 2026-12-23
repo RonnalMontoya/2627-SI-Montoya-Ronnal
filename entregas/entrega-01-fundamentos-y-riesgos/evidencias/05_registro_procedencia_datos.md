@@ -1,6 +1,6 @@
 # Registro de Procedencia de Datos — Entrega 01 (Sección 1)
 
-> **Caso de estudio (anonimizado):** Hospital General "HG-Durán" *(referencia pública: Hospital General Dr. Enrique Ortega Moreira de Durán — MSP Ecuador)*  
+> **Caso de estudio:** Hospital General Dr. Enrique Ortega Moreira de Durán — MSP Ecuador  
 > **Propósito:** Garantizar trazabilidad metodológica y ética diferenciando con claridad los datos públicos verificados (🟢), los datos ficticios generados (🟣) y los elementos mixtos (🟢🟣), dejando constancia explícita de que las valoraciones CID y criticidades corresponden a **⚪ Juicio del analista**.
 
 ---
@@ -9,7 +9,7 @@
 
 | ID | Dato registrado | Categoría | Fuente pública oficial | Fecha de consulta | Observación |
 | --- | --- | --- | --- | --- | --- |
-| DP-01 | Establecimiento público de salud perteneciente al Ministerio de Salud Pública (MSP) del Ecuador | Identidad institucional | [MSP, 13-10-2022][msp-apertura] | 2026-12-23 | Referencia únicamente contextual; en el informe se anonimiza como **Hospital General "HG-Durán"**. |
+| DP-01 | Establecimiento público de salud perteneciente al Ministerio de Salud Pública (MSP) del Ecuador | Identidad institucional | [MSP, 13-10-2022][msp-apertura] | 2026-12-23 | Nombre real del establecimiento de estudio: **Hospital General Dr. Enrique Ortega Moreira de Durán**. |
 | DP-02 | Clasificación como establecimiento de **segundo nivel de atención** | Perfil operativo | [MSP, 13-10-2022][msp-apertura] | 2026-12-23 | Define el nivel de complejidad clínica modelado en el caso. |
 | DP-03 | Ubicación en el cantón Durán, provincia del Guayas (km 2,5 vía Durán-Tambo) | Ubicación general | [MSP, 13-10-2022][msp-apertura] | 2026-12-23 | No incluye planos ni coordenadas internas. |
 | DP-04 | Cerca de **500 000 personas** beneficiadas | Dimensión de servicio | [MSP, 13-10-2022][msp-apertura] | 2026-12-23 | Justifica la criticidad de disponibilidad en servicios esenciales. |
@@ -34,7 +34,7 @@
 
 | ID | Dato generado | Dónde se usa | Razón de plausibilidad académica |
 | --- | --- | --- | --- |
-| DG-01 | Nombre anonimizado **Hospital General "HG-Durán"** | Secciones 1.1–1.2 y todo el repositorio | Cumple la guía (nombre ficticio) evitando suplantar o exponer a una institución real. |
+| DG-01 | **Atribución de datos internos** al hospital: equipos, red, sistemas, controles y carencias | Todo el repositorio | Son supuestos académicos verosímiles; no provienen de la institución ni describen su situación real. |
 | DG-02 | **~420 usuarios internos hipotéticos** (médicos, enfermería, diagnóstico, farmacia, administrativos y TI) | Sección 1.2 | Proporción plausible para un hospital general de 120 camas con varios turnos; es cercana a la suma de los 125 profesionales de la apertura y las 307 vacantes convocadas (DP-12). |
 | DG-03 | **~90 PCs clínicas** (`ACT-01`), **~45 PCs administrativas** (`ACT-02`) y **~15 estaciones de diagnóstico/imagenología** (`ACT-03`) | Secciones 1.3–1.4 | Coherente con la cartera de servicios (consultorios externos, estaciones de enfermería, admisión, farmacia, laboratorio y rayos X). |
 | DG-04 | **~20 tablets / terminales portátiles clínicas** (`ACT-20`) | Secciones 1.3–1.4 | Escala realista para rondas de enfermería, triage y registro ágil en hospitalización/emergencia de 120 camas. |
@@ -53,7 +53,7 @@
 - **Coherencia:** los datos generados no contradicen la información pública ni se contradicen entre documentos, y suponen una inversión en seguridad modesta.
 
 1. **Verificación previa de datos públicos:** Solo se marcan como 🟢 los hechos generales consultables en portales oficiales o normativa vigente; nunca se asume ni infiere configuración técnica interna a partir de noticias.
-2. **Anonimización estricta:** La organización se nombra siempre como **Hospital General "HG-Durán"** en el cuerpo del análisis, mencionando el establecimiento de referencia únicamente en la ficha metodológica y registro de procedencia.
+2. **Nombre real, datos internos ficticios:** El hospital se nombra por su nombre real junto a información pública citada; todo dato interno es generado (🟣) y se presenta como modelo académico que no describe su situación real.
 3. **Prohibición de información sensible o real reservada:** Queda estrictamente prohibido generar, copiar o solicitar contraseñas, tokens, claves API, nombres de pacientes/funcionarios, cédulas, historias clínicas reales, direcciones IP públicas/internas reales, nombres reales de servidores o planos internos del hospital.
 4. **Criterio de plausibilidad proporcional:** Toda cantidad ficticia (usuarios, estaciones, tablets, servidores) se deriva de forma aproximada de la escala pública de referencia (~120 camas y cartera de segundo nivel), explicitando que es un estimado académico.
 5. **Trazabilidad obligatoria en tablas:** Cada fila del inventario de activos declara su `Origen del dato` con exactamente una de tres etiquetas (`🟢`, `🟣` o `🟢🟣`), mientras que los puntajes CID, totales, criticidades y justificaciones se documentan como `⚪ Juicio del analista`.

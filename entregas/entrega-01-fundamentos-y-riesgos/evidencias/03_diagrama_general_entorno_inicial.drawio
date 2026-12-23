@@ -1,12 +1,12 @@
 <mxfile host="app.diagrams.net" modified="2026-12-22T20:43:00.000Z" agent="Antigravity" version="24.7.17" type="device">
-  <diagram id="hg-duran-entorno-inicial" name="Entorno Inicial 1.5 - HG-Duran">
+  <diagram id="entorno-inicial-hospital-duran" name="Entorno Inicial 1.5 - Hospital de Duran">
     <mxGraphModel dx="1420" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1620" pageHeight="1340" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
 
         <!-- Title Banner -->
-        <mxCell id="title" value="Hospital General &quot;HG-Durán&quot; — Diagrama General del Entorno Tecnológico Inicial (1.5)&#10;Modelo académico, no representa la red real" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#263238;strokeColor=#102027;fontColor=#ffffff;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="title" value="Hospital General Dr. Enrique Ortega Moreira de Durán — Diagrama General del Entorno Tecnológico Inicial (1.5)&#10;Modelo académico, no representa la red real" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#263238;strokeColor=#102027;fontColor=#ffffff;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry x="60" y="20" width="1500" height="60" as="geometry" />
         </mxCell>
 

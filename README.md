@@ -10,11 +10,11 @@ Repositorio de trabajo para el **Componente Práctico - Experimental** de la asi
 
 | Aspecto | Estado | Detalle |
 | --- | --- | --- |
-| **Fase actual** | Entrega 01 completada (documental) | Secciones 1, 2 y 3 elaboradas con informe, presentación, guion de video y evidencias. Entregas 02, 03 y 04 pendientes. |
-| **Empresa / organización** | **Definida (anonimizada)** | **Hospital General "HG-Durán"** — caso anonimizado basado exclusivamente en información pública del Hospital General Dr. Enrique Ortega Moreira de Durán (MSP Ecuador). Sin datos sensibles ni diagramas internos reales. |
-| **Modalidad de trabajo** | Por confirmar | La guía permite trabajo individual o grupal (máximo 3 personas). |
-| **Stack de herramientas** | Por confirmar | Se definirá según disponibilidad (simuladores, DBMS, laboratorios web y monitoreo). |
-| **Periodo / Ambiente** | Por confirmar | Campos en blanco en el PDF original; completar al elaborar el informe UEA. |
+| **Fase actual** | Entrega 01 completada | Secciones 1, 2 y 3 con informe en PDF, diapositivas, guion, evidencias y [video](entregas/entrega-01-fundamentos-y-riesgos/README.md#video-de-la-exposición). Entregas 02, 03 y 04 pendientes. |
+| **Empresa / organización** | **Definida** | **Hospital General Dr. Enrique Ortega Moreira de Durán** (MSP Ecuador). Caso real trabajado con información pública; los datos internos son ficticios. Sin datos sensibles ni diagramas internos reales. |
+| **Modalidad de trabajo** | Individual | Estudiante: Montoya Zamora Ronnal. |
+| **Herramientas (Entrega 01)** | Definidas | Markdown, Mermaid, Draw.io, Marp, Git y GitHub. Las de las entregas 02 a 04 se definirán al iniciarlas. |
+| **Periodo / Ambiente** | 2026 - 2027 | Escritorio / análisis documental controlado. |
 | **Entrega final** | Pendiente (Semana 16) | Informe en formato UEA + video/exposición (10–15 min) vía Aula Virtual (Moodle). |
 
 ---
@@ -247,7 +247,7 @@ La guía indica que las actividades se desarrollan a lo largo de las **semanas 1
 
 | Etapa | Semanas sugeridas | Bloque de entrega | Actividades | Entregables clave | Estado |
 | --- | --- | --- | --- | --- | --- |
-| **0. Definición previa** | Inicio | — | Definir **empresa real o ficticia**, modalidad y herramientas disponibles | Caso anonimizado **Hospital General "HG-Durán"** aprobado | Completada (empresa definida) |
+| **0. Definición previa** | Inicio | — | Definir **empresa real o ficticia**, modalidad y herramientas disponibles | **Hospital General Dr. Enrique Ortega Moreira de Durán** definido | Completada (empresa definida) |
 | **1. Contexto y activos** | Semanas 1–2 | Entrega 01 | Fase 1 (1.1–1.5) | Descripción organizacional, inventario CIA (21 activos), diagrama conceptual | Completada (documental) |
 | **2. Fundamentos y estándares** | Semanas 3–4 | Entrega 01 | Fase 2 (2.1–2.4) | Mapeo ISO 27001/27002/NIST/EGSI 3.0/LOPDP, controles físicos/lógicos, tabla relacional | Completada (documental) |
 | **3. Gestión de riesgos** | Semanas 5–6 | Entrega 01 | Fase 3 (3.1–3.4) | Catálogo de amenazas/atacantes, matriz 5×5 (14 riesgos), mapa de calor y horizontes 0–30d / 1–3m / 3–6m | Completada (documental) |
@@ -271,5 +271,4 @@ La guía indica que las actividades se desarrollan a lo largo de las **semanas 1
 
 ## Próximo Paso
 
-1. Completar los campos de portada (`Periodo Académico`, `Ambiente`, `Docente` e integrantes si es grupal) en el informe de la Entrega 01 y exportar a plantilla oficial UEA si se requiere.
-2. Confirmar el stack de herramientas locales para iniciar la **Entrega 02 — Seguridad Web (Actividad 4)**.
+Iniciar la **Entrega 02 — Seguridad Web (Actividad 4)**, confirmando antes el laboratorio y las herramientas de revisión.

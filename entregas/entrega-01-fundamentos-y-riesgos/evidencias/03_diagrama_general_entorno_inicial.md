@@ -1,8 +1,9 @@
-# Diagrama General del Entorno Tecnológico Inicial — Hospital General "HG-Durán" (1.5)
+# Diagrama General del Entorno Tecnológico Inicial — Hospital General Dr. Enrique Ortega Moreira de Durán (1.5)
 
 > **Aviso obligatorio:** **Modelo académico, no representa la red real.**  
 > Este diagrama ilustra un estado inicial conceptual y ficticio para la Actividad 1.5 de la Guía de Prácticas #01 (`UEA-L-UFPTI-015`). **No contiene direcciones IP reales, nombres de servidores reales, contraseñas ni planos internos** del Hospital General Dr. Enrique Ortega Moreira de Durán.
 
+- **Imagen (PNG):** [03_diagrama_general_entorno_inicial.png](03_diagrama_general_entorno_inicial.png)
 - **Versión editable Draw.io:** [03_diagrama_general_entorno_inicial.drawio](03_diagrama_general_entorno_inicial.drawio) *(abrir en Draw.io Desktop, `app.diagrams.net` o la extensión Draw.io de VS Code).*
 
 ---
@@ -23,7 +24,7 @@
 
 ```mermaid
 flowchart TB
-    TITLE["Hospital General HG-Durán — Entorno Inicial<br/>Modelo académico, no representa la red real"]
+    TITLE["Hospital General Dr. Enrique Ortega Moreira de Durán — Entorno Inicial<br/>Modelo académico, no representa la red real"]
     LEY["LEYENDA DE PROCEDENCIA<br/>🟢 Público verificado: nombres de áreas y servicios<br/>🟣 Generado: red, equipos, sistemas y controles<br/>🟢🟣 Mixto: área real con equipamiento generado<br/>Verde: control existente · Rojo punteado: NO existe"]
 
     subgraph EXT["SALIDA A INTERNET Y USUARIOS EXTERNOS (🟣 Generado)"]
@@ -82,7 +83,6 @@ flowchart TB
     subgraph CTRL_MISS["CONTROLES QUE NO EXISTEN AÚN (Brechas 🟣)"]
         M_EDR["[NO EXISTE] EDR centralizado"]
         M_MDM["[NO EXISTE] MDM en tablets/móviles"]
-        M_BIO["[NO EXISTE] Biometría / UPS monitoreado / Bitácora digital"]
     end
 
     TITLE ~~~ LEY ~~~ EXT
@@ -124,7 +124,7 @@ flowchart TB
     class FW,WEB_PORTAL,IAM,SW,AP,SRV_LOG,C_AV,C_FIS,C_BKP exist
     class CIT,INET,SRV_WEB,SRV_HIS,WEB_ADMIN,DB_CLIN,DB_FARM,DB_ADM gen
     class U_ASIST,U_DIAG,U_ADMIN mix
-    class NOWAF,NOMFA,NOBKP,NOENC,NOVLAN,NOWIFI,M_EDR,M_MDM,M_BIO miss
+    class NOWAF,NOMFA,NOBKP,NOENC,NOVLAN,NOWIFI,M_EDR,M_MDM miss
 ```
 
 ---

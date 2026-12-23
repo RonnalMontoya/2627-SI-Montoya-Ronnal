@@ -23,10 +23,10 @@
 | **Ambiente** | Escritorio / Análisis documental controlado |
 | **Docente** | Ing. Edwin Gustavo Fernández Sánchez, Mgs. |
 | **Estudiante** | Montoya Zamora Ronnal  |
-| **Organización analizada (anonimizada)** | **Hospital General "HG-Durán"** *(modelo académico basado en información pública del Hospital General Dr. Enrique Ortega Moreira de Durán — MSP Ecuador)* |
+| **Organización analizada** | **Hospital General Dr. Enrique Ortega Moreira de Durán** — Ministerio de Salud Pública del Ecuador *(modelo académico: datos públicos citados y datos internos ficticios)* |
 | **Fecha de presentación** | 31 de diciembre de 2026 |
 
-> **Declaración ética y de alcance:** **Modelo académico, no representa la red real.** Esta entrega es estrictamente documental: no se ejecutaron escaneos, pruebas activas ni accesos a sistemas reales. No incluye contraseñas, credenciales, datos personales, información reservada ni planos o diagramas internos de la institución real.
+> **Declaración ética y de alcance:** **Modelo académico, no representa la red real.** Esta entrega es estrictamente documental: no se ejecutaron escaneos, pruebas activas ni accesos a sistemas reales. No incluye contraseñas, credenciales, datos personales, información reservada ni planos o diagramas internos de la institución real. Los equipos, la red, los sistemas, los controles y las carencias descritos son supuestos académicos y **no describen la situación real del hospital**.
 
 ---
 
@@ -38,7 +38,7 @@ Para abordar estos riesgos con rigor metodológico, los estándares internaciona
 
 En el ámbito ecuatoriano, el **Esquema Gubernamental de Seguridad de la Información (EGSI 3.0)**, establecido por el Acuerdo Ministerial Nro. MINTEL-MINTEL-2024-0003 y basado en ISO/IEC 27001:2022, ISO/IEC 27002:2022 e ISO/IEC 27005:2022 (Ministerio de Telecomunicaciones y de la Sociedad de la Información [MINTEL], 2024b), prevé en su implementación la figura del Oficial de Seguridad de la Información (OSI) y un Comité de Seguridad de la Información (MINTEL, 2024a). Paralelamente, la **Ley Orgánica de Protección de Datos Personales** clasifica los datos de salud como datos sensibles (Asamblea Nacional del Ecuador, 2021), y su **Reglamento General** (Decreto Ejecutivo Nro. 904) desarrolla la aplicación de la ley (Presidencia de la República del Ecuador, 2023).
 
-El presente informe documenta el primer bloque incremental de la Guía de Prácticas #01, sentando una línea base verificable y éticamente anonimizada para el caso **Hospital General "HG-Durán"**, que servirá como fundamento directo para las siguientes entregas de seguridad web, bases de datos y redes LAN/Wi-Fi.
+El presente informe documenta el primer bloque incremental de la Guía de Prácticas #01, sentando una línea base verificable en sus datos públicos para el caso del **Hospital General Dr. Enrique Ortega Moreira de Durán**, que servirá como fundamento directo para las siguientes entregas de seguridad web, bases de datos y redes LAN/Wi-Fi.
 
 ---
 
@@ -46,7 +46,7 @@ El presente informe documenta el primer bloque incremental de la Guía de Práct
 
 ### 2.1 Objetivo general
 
-Elaborar la línea base documental de seguridad informática para el entorno organizacional anonimizado **Hospital General "HG-Durán"**, abarcando la caracterización de activos, el mapeo a estándares y controles vigentes, y la evaluación y priorización de riesgos conforme a las Secciones 1, 2 y 3 de la Guía de Prácticas #01 (`UEA-L-UFPTI-015`).
+Elaborar la línea base documental de seguridad informática para el **Hospital General Dr. Enrique Ortega Moreira de Durán**, abarcando la caracterización de activos, el mapeo a estándares y controles vigentes, y la evaluación y priorización de riesgos conforme a las Secciones 1, 2 y 3 de la Guía de Prácticas #01 (`UEA-L-UFPTI-015`).
 
 ### 2.2 Objetivos específicos
 
@@ -66,7 +66,7 @@ Elaborar la línea base documental de seguridad informática para el entorno org
 
 ### 3.2 Procedimiento metodológico
 
-1. **Recopilación pública y anonimización:** Consulta de información pública oficial del MSP sobre el nivel de atención, capacidad y cartera general de servicios del hospital de referencia; adopción del nombre anonimizado **Hospital General "HG-Durán"**.
+1. **Recopilación pública:** Consulta de información oficial del MSP sobre el nivel de atención, capacidad y cartera de servicios del **Hospital General Dr. Enrique Ortega Moreira de Durán**; todo dato interno no publicado se genera como supuesto académico.
 2. **Trazabilidad mediante etiquetado de datos:** Clasificación sistemática de cada dato, área, activo, brecha y valoración usando la convención de etiquetas detallada en la Sección 3.3, documentada en el registro de procedencia de datos (Anexo E).
 3. **Modelado de activos y arquitectura inicial:** Construcción de un inventario de 21 activos en 9 categorías (valoración CID `1–3`) y diagramación de una arquitectura lógica inicial en Mermaid y Draw.io destacando controles existentes y controles inexistentes.
 4. **Alineación normativa y selección de controles:** Comprobación de las subcategorías de NIST CSF 2.0 en su herramienta oficial de referencia y de las salvaguardas de CIS Controls v8.1 y su grupo de implementación en la especificación de evaluación de CIS. Los números de ISO/IEC 27002:2022 se contrastaron con las correspondencias publicadas por NIST y con un listado secundario, porque no se consultó el texto de pago de la norma. Se priorizaron medidas proporcionales al presupuesto de un hospital público.
@@ -91,7 +91,7 @@ Elaborar la línea base documental de seguridad informática para el entorno org
 
 | Aspecto | Descripción | Origen del dato |
 | --- | --- | :-: |
-| **Nombre ficticio / anonimizado** | Hospital General "HG-Durán" *(referencia contextual: Hospital General Dr. Enrique Ortega Moreira de Durán)* | 🟣 |
+| **Nombre de la organización** | Hospital General Dr. Enrique Ortega Moreira de Durán | 🟢 |
 | **Actividad principal** | Prestación pública de servicios de salud de segundo nivel de atención del MSP (consulta externa, emergencia, hospitalización, cirugía, atención gineco-obstétrica, cuidados intensivos, diálisis, diagnóstico y rehabilitación). | 🟢 |
 | **Cobertura / capacidad de referencia** | Cerca de 500 000 personas beneficiadas; área de hospitalización con 120 camas (53 disponibles al iniciar la segunda fase, en diciembre de 2022). | 🟢 |
 | **Número aproximado de usuarios** | ~420 usuarios internos hipotéticos (personal médico, enfermería, diagnóstico, farmacia, administrativo y TI) y flujo externo variable en el portal informativo y de citas. *(Referencia pública: 125 profesionales a la apertura y una convocatoria posterior para 307.)* | 🟣 |
@@ -142,7 +142,7 @@ Elaborar la línea base documental de seguridad informática para el entorno org
 ```mermaid
 %%{init: {"flowchart": {"wrappingWidth": 460, "nodeSpacing": 24, "rankSpacing": 34}, "themeVariables": {"fontSize": "20px"}}}%%
 flowchart TB
-    TITLE["Hospital General HG-Durán — Entorno Inicial · Modelo académico, no representa la red real"]
+    TITLE["Hospital General Dr. Enrique Ortega Moreira de Durán — Entorno Inicial<br/>Modelo académico, no representa la red real"]
     EXT["Pacientes / Ciudadanos<br/>e Internet (🟣)"] <--> FW["ACT-19: Router / Firewall<br/>EXISTE: NAT básico (🟣)"]
     FW <--> WEB["ACT-05 Servidor web<br/>ACT-10 Portal de citas<br/>EXISTE: HTTPS básico (🟣)"]
     FW <--> SW["ACT-16: Red LAN sin VLAN<br/>EXISTE: conectividad básica (🟣)"]
@@ -169,7 +169,7 @@ flowchart TB
 
 #### 4.2.1 Aplicación de los 8 conceptos fundamentales (2.1) *(⚪ Juicio del analista)*
 
-| Concepto | Ejemplo concreto en Hospital General "HG-Durán" |
+| Concepto | Ejemplo concreto en el Hospital de Durán |
 | --- | --- |
 | **Confidencialidad** | Un recepcionista de Admisión agenda citas pero no visualiza diagnósticos médicos ni resultados de laboratorio (`ACT-13`, `ACT-14`). |
 | **Integridad** | El registro de una prescripción o alergia medicamentosa en `ACT-07` valida formato, rango y sesión para impedir alteraciones que afecten la dispensación en Farmacia (`ACT-08`). |
@@ -182,7 +182,7 @@ flowchart TB
 
 #### 4.2.2 Relación con estándares y marcos verificados (2.2)
 
-| Estándar / Marco | Cláusulas / Controles / Subcategorías verificadas | Aplicación al caso "HG-Durán" | Origen |
+| Estándar / Marco | Cláusulas / Controles / Subcategorías verificadas | Aplicación al Hospital de Durán | Origen |
 | --- | --- | --- | :-: |
 | **ISO/IEC 27001:2022** | **Cl. 4** Contexto · **Cl. 5** Liderazgo · **Cl. 6** Planificación · **Cl. 7** Apoyo · **Cl. 8** Operación · **Cl. 9** Evaluación del desempeño · **Cl. 10** Mejora | Estructura el SGSI hospitalario: alcance (Cl. 4), comité y OSI (Cl. 5), gestión de riesgos (Cl. 6), recursos/capacitación (Cl. 7), operación de controles (Cl. 8), auditorías (Cl. 9) y mejora continua (Cl. 10). | 🟢 |
 | **ISO/IEC 27002:2022** | **Org.:** `5.15`, `5.17`, `5.18` · **Personas:** `6.3` · **Físicos:** `7.2`, `7.7`, `7.11` · **Tec.:** `8.1`, `8.2`, `8.5`, `8.7`, `8.8`, `8.9`, `8.13`, `8.15`, `8.20`, `8.22`, `8.24`, `8.26`, `8.28` *(20 controles)* | Mapean salvaguardas de control de acceso, credenciales, concienciación, cuarto técnico, escritorio limpio, endpoints, antimalware, parches, configuración, respaldos, logs, redes, cifrado y seguridad web/código. | 🟢 |
@@ -254,11 +254,28 @@ Incluye los cuatro riesgos críticos (`R-01` a `R-04`) y los dos altos de impact
 
 ---
 
+#### 4.2.6 Políticas internas y gestión del riesgo (2.2) *(⚪ Juicio del analista)*
+
+Como parte del modelo se **proponen** estas políticas internas; no describen las políticas reales del hospital.
+
+| Política propuesta | Regla principal | Control ISO 27002 |
+| --- | --- | :-: |
+| Control de acceso y cuentas | Cuenta individual, mínimo privilegio y baja inmediata al salir o rotar. | `5.15`, `5.18` |
+| Contraseñas y autenticación | Claves no compartidas y MFA en accesos administrativos y externos. | `5.17`, `8.5` |
+| Respaldo y recuperación | Copia diaria, una copia aislada y prueba de restauración trimestral. | `8.13` |
+| Puesto de trabajo | Bloqueo automático de pantalla y escritorio limpio. | `7.7` |
+| Concienciación | Charla semestral sobre *phishing* e ingeniería social. | `6.3` |
+| Registro y revisión | Conservar los eventos y revisar periódicamente los accesos. | `8.15` |
+
+**Gestión del riesgo:** se sigue el ciclo identificar, analizar (`P × I`), priorizar, tratar (mitigar, transferir, aceptar o evitar) y revisar. La matriz se actualiza al menos una vez al año o ante cambios importantes.
+
+---
+
 ### 4.3 Sección 3 — Gestión del riesgo, amenazas y vulnerabilidades
 
 #### 4.3.1 Amenazas internas y externas aplicadas (3.1) *(⚪ Juicio del analista)*
 
-| # | Amenaza | Tipo | Aplicación a "HG-Durán" |
+| # | Amenaza | Tipo | Aplicación al Hospital de Durán |
 | :-: | --- | --- | --- |
 | 1 | Malware (*ransomware*) | Externa/Mixta | Cifrado de BD clínica (`ACT-07`) o PCs (`ACT-01`), paralizando atención. |
 | 2 | Phishing | Externa | Suplantación del MSP/soporte para robar credenciales IAM (`ACT-12`). |
@@ -350,22 +367,24 @@ En `Origen`, 🟣 indica que el escenario de riesgo es generado. Los valores de 
 
 - **Criterios:** (1) **Nivel `NR`** (`16–25` primero), (2) **impacto asistencial/LOPDP** (continuidad 24/7 y datos sensibles), (3) **costo/esfuerzo** (*quick wins* inmediatos antes de proyectos de red estructurales).
 
-| Orden | Riesgo (`NR`) | Por qué va en esta posición |
-| :-: | --- | --- |
-| 1 | `R-01` (20) | Máximo nivel y puede detener toda la atención. |
-| 2 | `R-02` (20) | Mismo nivel; el MFA es barato y protege todos los accesos. |
-| 3 | `R-03` (16) | Se resuelve con funciones del directorio y complementa a `R-02`. |
-| 4 | `R-04` (16) | Expuesto a internet; corregir código requiere más esfuerzo que `R-03`. |
-| 5 | `R-06` (15) | Se adelanta a `R-05`: el bloqueo de sesión casi no tiene costo. |
-| 6 | `R-05` (15) | Mismo nivel, pero exige cambios controlados en la base y el código. |
-| 7 | `R-07` (12) | El más probable de los riesgos de nivel 12. |
-| 8 | `R-08` (12) | Reconfigurar la Wi-Fi es rápido y cierra una entrada a la LAN. |
-| 9 | `R-09` (12) | Cifrar tablets y probar copias requiere poca inversión. |
-| 10 | `R-10` (12) | Segmentar la red exige diseño y ventanas sin cortar la atención. |
-| 11 | `R-11` (9) | Impacto administrativo; se corrige con un procedimiento. |
-| 12 | `R-12` (8) | Frecuente, pero de impacto menor y corregible. |
-| 13 | `R-13` (8) | Poco probable; se transfiere al renovar el contrato. |
-| 14 | `R-14` (4) | Bajo y sobre una red aún no implementada; se acepta. |
+Requieren **atención inmediata** `R-01`, `R-02`, `R-03`, `R-04` y `R-06`. Los demás se gestionan en plazos posteriores con controles preventivos, correctivos o de monitoreo, según la última columna.
+
+| Orden | Riesgo (`NR`) | Por qué va en esta posición | Tipo de control |
+| :-: | --- | --- | --- |
+| 1 | `R-01` (20) | Máximo nivel y puede detener toda la atención. | Preventivo y correctivo |
+| 2 | `R-02` (20) | Mismo nivel; el MFA es barato y protege todos los accesos. | Preventivo |
+| 3 | `R-03` (16) | Se resuelve con funciones del directorio y complementa a `R-02`. | Preventivo y de monitoreo |
+| 4 | `R-04` (16) | Expuesto a internet; corregir código requiere más esfuerzo que `R-03`. | Preventivo y correctivo |
+| 5 | `R-06` (15) | Se adelanta a `R-05`: el bloqueo de sesión casi no tiene costo. | Preventivo y de monitoreo |
+| 6 | `R-05` (15) | Mismo nivel, pero exige cambios controlados en la base y el código. | Preventivo y de monitoreo |
+| 7 | `R-07` (12) | El más probable de los riesgos de nivel 12. | Preventivo y correctivo |
+| 8 | `R-08` (12) | Reconfigurar la Wi-Fi es rápido y cierra una entrada a la LAN. | Preventivo |
+| 9 | `R-09` (12) | Cifrar tablets y probar copias requiere poca inversión. | Preventivo y correctivo |
+| 10 | `R-10` (12) | Segmentar la red exige diseño y ventanas sin cortar la atención. | Preventivo y de monitoreo |
+| 11 | `R-11` (9) | Impacto administrativo; se corrige con un procedimiento. | Preventivo |
+| 12 | `R-12` (8) | Frecuente, pero de impacto menor y corregible. | Preventivo y correctivo |
+| 13 | `R-13` (8) | Poco probable; se transfiere al renovar el contrato. | Correctivo y de monitoreo |
+| 14 | `R-14` (4) | Bajo y sobre una red aún no implementada; se acepta. | De monitoreo |
 
 | Horizonte | Riesgos | Justificación | Estrategia predominante |
 | --- | --- | --- | --- |
@@ -377,7 +396,7 @@ En `Origen`, 🟣 indica que el escenario de riesgo es generado. Los valores de 
 
 ## 5. Conclusiones Parciales
 
-1. La anonimización bajo **Hospital General "HG-Durán"** junto con el sistema de etiquetas (`🟢`, `🟣`, `🟢🟣`, `⚪`) y el registro de procedencia permitió elaborar una línea base hospitalaria realista, ética y completamente trazable sin exponer información institucional reservada.
+1. El uso de información pública del **Hospital General Dr. Enrique Ortega Moreira de Durán** junto con el sistema de etiquetas (`🟢`, `🟣`, `🟢🟣`, `⚪`) y el registro de procedencia permitió elaborar una línea base hospitalaria realista y trazable, que distingue los hechos públicos de los supuestos académicos sin incluir información reservada.
 2. El inventario de **21 activos** en las nueve categorías exigidas (escala CID `1–3`) evidenció que **71,4% son prioritarios** (**4 Críticos `9/9`** y **11 Altos `7–8`**), concentrándose la mayor criticidad en el servidor HIS, la base de datos clínica, el sistema IAM y los historiales médicos.
 3. La articulación verificada entre **ISO/IEC 27001:2022**, **ISO/IEC 27002:2022**, **NIST CSF 2.0**, **CIS Controls v8.1 IG1**, **EGSI 3.0** y el **Reglamento General de la LOPDP** permitió seleccionar **10 medidas físicas y lógicas** viables para el presupuesto de un hospital público, priorizando soluciones nativas y de código abierto antes que plataformas comerciales complejas.
 4. La matriz de riesgos `5×5` identificó **14 riesgos** (**4 Críticos**, **6 Altos**, **3 Moderados** y **1 Bajo**), orientando el horizonte inmediato (`0–30 días`) hacia *ransomware*, *phishing*, robo de credenciales, exposición web y accesos no autorizados en sesiones clínicas, y preparando el terreno para las Entregas 02 (Web), 03 (BD) y 04 (Redes LAN/Wi-Fi y Propuesta Final).
@@ -421,11 +440,11 @@ Presidencia de la República del Ecuador. (2023, 13 de noviembre). *Decreto Ejec
 | Anexo | Archivo en el repositorio | Descripción |
 | --- | --- | --- |
 | **Anexo A** | [03_diagrama_general_entorno_inicial.md](../evidencias/03_diagrama_general_entorno_inicial.md) | Diagrama general inicial (Mermaid), controles existentes vs. inexistentes y leyenda 🟢/🟣 (1.5). |
-| **Anexo B** | [03_diagrama_general_entorno_inicial.drawio](../evidencias/03_diagrama_general_entorno_inicial.drawio) | Versión editable en Draw.io del diagrama general inicial (1.5). |
+| **Anexo B** | [03_diagrama_general_entorno_inicial.drawio](../evidencias/03_diagrama_general_entorno_inicial.drawio) y [PNG](../evidencias/03_diagrama_general_entorno_inicial.png) | Versión editable en Draw.io e imagen del diagrama general inicial (1.5). |
 | **Anexo C** | [tabla-relacional-controles.csv](../evidencias/tabla-relacional-controles.csv) | Tabla relacional de 12 registros con controles verificados ISO 27002:2022, CIS v8.1 IG1 y NIST CSF 2.0 (2.4). |
 | **Anexo D** | [matriz-riesgos.csv](../evidencias/matriz-riesgos.csv) | Matriz de riesgos `5×5` con los 14 riesgos (`R-01`–`R-14`), tratamiento, plazo y origen (3.3). |
 | **Anexo E** | [05_registro_procedencia_datos.md](../evidencias/05_registro_procedencia_datos.md) | Registro de procedencia: tabla de datos públicos (🟢), datos generados (🟣) y reglas de generación. |
 | **Anexo F** | [inventario-activos-cia.csv](../evidencias/inventario-activos-cia.csv) | Inventario de 21 activos en escala CID `1–3` con justificación y `Origen del dato` (1.3–1.4). |
-| **Anexo G** | [presentacion-entrega-01.md](../presentacion/presentacion-entrega-01.md) | Estructura de 12 diapositivas de apoyo para la exposición de la Entrega 01. |
-| **Anexo H** | [guion-video-entrega-01.md](../guion-video/guion-video-entrega-01.md) | Guion cronometrado (`08:30–09:30 min`) para la grabación del video de avance. |
+| **Anexo G** | [DIAPOSITIVAS_AVANCE_01.pdf](../presentacion/DIAPOSITIVAS_AVANCE_01.pdf) | 10 diapositivas de apoyo para la exposición de la Entrega 01. |
+| **Anexo H** | [GUION_EXPOSICION_AVANCE_01.md](../guion-video/GUION_EXPOSICION_AVANCE_01.md) | Guion cronometrado (unos 6 minutos) para la grabación del video de avance. |
 | **Anexo I** | [04_tablas_controles_y_matriz_riesgos.md](../evidencias/04_tablas_controles_y_matriz_riesgos.md) | Tabla relacional, justificación de controles, matriz de riesgos, mapa de calor y priorización (2.4 y Sección 3). |
