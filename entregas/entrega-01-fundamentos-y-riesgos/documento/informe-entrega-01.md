@@ -5,7 +5,7 @@
 | Campo | Valor |
 | --- | --- |
 | **Institución** | Universidad Estatal Amazónica (UEA) |
-| **Carrera** | Ingeniería en Telecomunicaciones e Informática |
+| **Carrera** | Ingeniería en Tecnologías de la Información |
 | **Unidad de Organización Curricular** | Profesional |
 | **Asignatura** | Seguridad Informática (`UEA-L-UFPTI-015`) |
 | **Práctica N.°** | Guía de Prácticas #01 — Entrega Parcial 01 (Secciones 1, 2 y 3) |

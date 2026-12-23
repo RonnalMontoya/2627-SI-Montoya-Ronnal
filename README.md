@@ -1,6 +1,6 @@
 # Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)
 
-Repositorio de trabajo para el **Componente Práctico - Experimental** de la asignatura **Seguridad Informática** (7mo Semestre, Ingeniería en Telecomunicaciones e Informática — Universidad Estatal Amazónica).
+Repositorio de trabajo para el **Componente Práctico - Experimental** de la asignatura **Seguridad Informática** (7mo Semestre, Ingeniería en Tecnologías de la Información — Universidad Estatal Amazónica).
 
 > **Documento base:** [guia/Guia_Practicas_01_Seguridad_Informatica.pdf](guia/Guia_Practicas_01_Seguridad_Informatica.pdf)
 

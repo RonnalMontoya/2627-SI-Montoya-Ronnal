@@ -31,6 +31,8 @@ Esta entrega abarca las **Actividades 1, 2 y 3** de la guía:
 
 | Carpeta | Archivo | Propósito |
 | --- | --- | --- |
+| `documento/` | [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | **Informe en PDF** para la entrega (generado desde el archivo Markdown). |
+| `evidencias/` | [04_tablas_controles_y_matriz_riesgos.md](evidencias/04_tablas_controles_y_matriz_riesgos.md) | Tabla relacional, justificación de controles, matriz 5×5 justificada, mapa de calor y priorización. |
 | `documento/` | [INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) | **Informe formal oficial UEA:** datos informativos, introducción (APA 7 ≤ 5 años), objetivos, desarrollo (con etiquetado), resultados (Secciones 1–3), conclusiones parciales, bibliografía y anexos enlazados. |
 | `documento/` | [informe-entrega-01.md](documento/informe-entrega-01.md) | Borrador de trabajo previo (conservado como respaldo). |
 | `presentacion/` | [DIAPOSITIVAS_AVANCE_01.md](presentacion/DIAPOSITIVAS_AVANCE_01.md) | **Presentación Marp (16:9, 10 diapositivas):** portada, contexto/procedencia, hallazgos, activos CID, arquitectura, estándares, matriz 5×5, mapa de calor, plan de tratamiento y conclusiones. |

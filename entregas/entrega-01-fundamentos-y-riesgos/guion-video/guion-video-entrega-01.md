@@ -22,7 +22,7 @@
 ### `[00:00 – 00:45]` Bloque 1 — Portada *(Diapositiva 1)*
 - **En pantalla:** Diapositiva 1 (Portada).
 - **Narración:**
-  > "Hola, soy Ronnal Montoya, estudiante de la carrera de Ingeniería en Telecomunicaciones e Informática de la Universidad Estatal Amazónica. En este video presento la Entrega 01 de la Guía de Prácticas #01 de la asignatura Seguridad Informática, correspondiente a los fundamentos, activos de información y gestión del riesgo aplicados al caso anonimizado **Hospital General HG-Durán**, modelado a partir de información pública del Hospital General Dr. Enrique Ortega Moreira de Durán."
+  > "Hola, soy Ronnal Montoya, estudiante de la carrera de Ingeniería en Tecnologías de la Información de la Universidad Estatal Amazónica. En este video presento la Entrega 01 de la Guía de Prácticas #01 de la asignatura Seguridad Informática, correspondiente a los fundamentos, activos de información y gestión del riesgo aplicados al caso anonimizado **Hospital General HG-Durán**, modelado a partir de información pública del Hospital General Dr. Enrique Ortega Moreira de Durán."
 
 ### `[00:45 – 01:35]` Bloque 2 — Ética, etiquetas y agenda *(Diapositivas 2 y 3)*
 - **En pantalla:** Diapositiva 2 y cambio a Diapositiva 3 al minuto `01:20`.
