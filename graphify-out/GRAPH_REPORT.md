@@ -1,18 +1,18 @@
-# Graph Report - 2627-SI-Montoya-Ronnal  (2026-12-22)
+# Graph Report - 2627-SI-Montoya-Ronnal  (2026-12-23)
 
 ## Corpus Check
-- 12 files · ~24,151 words
+- 13 files · ~25,990 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 22 file(s) not represented in the graph (top: (none) 18, .csv 3, .drawio 1)
-- WARNING: 22 of 35 files seen (63%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 22 of 36 files seen (61%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 153 nodes · 165 edges · 13 communities
+- 165 nodes · 177 edges · 15 communities
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8d357e40`
+- Built from commit: `ecbec5e9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,18 +29,20 @@
 - Guion Detallado
 - Informe de Avance — Entrega 01: Fundamentos y Riesgos
 - UNIVERSIDAD ESTATAL AMAZÓNICA (UEA)
+- DIAPOSITIVAS_AVANCE_01.md
 - Registro de Procedencia de Datos — Entrega 01 (Sección 1)
+- Análisis Detallado de las 9 Fases / Actividades
 
 ## God Nodes (most connected - your core abstractions)
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
 
-## Communities (13 total, 0 thin omitted)
+## Communities (15 total, 0 thin omitted)
 
 ### Community 0 - "Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)"
-Cohesion: 0.09
-Nodes (22): 1. Caracterización del entorno organizacional y activos de información, 2. Análisis de fundamentos, modelos y estándares de seguridad informática, 3. Gestión del riesgo, amenazas y vulnerabilidades, 4. Seguridad para sistemas web, 5. Seguridad en bases de datos, 6. Seguridad en redes LAN e inalámbricas, 7. Análisis de tráfico, monitoreo y evidencias técnicas, 8. Propuesta integral de seguridad informática (+14 more)
+Cohesion: 0.17
+Nodes (12): Convención de etiquetas de datos (trazabilidad), Estado Actual del Proyecto, Estructura del Repositorio y Plan de 4 Entregas Incrementales, Estructura Obligatoria del Informe (Formato UEA), Ficha Técnica de la Guía, Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`), Herramientas Sugeridas en la Guía, Hoja de Ruta Propuesta (+4 more)
 
 ### Community 1 - "5.2 Sección 2 — Fundamentos, modelos, estándares y controles de seguridad"
 Cohesion: 0.12
@@ -55,8 +57,8 @@ Cohesion: 0.29
 Nodes (7): Actividad 1 — Caracterización del entorno organizacional y activos de información, Actividad 2 — Análisis de fundamentos, modelos y estándares de seguridad informática, Actividad 3 — Gestión del riesgo, amenazas y vulnerabilidades, Enfoque Incremental, Entrega 01 — Fundamentos y Riesgos, Organización de esta Entrega y Archivos Generados, Secciones de la Guía que Cubre
 
 ### Community 4 - "entrega-01-fundamentos-y-riesgos/README.md"
-Cohesion: 0.15
-Nodes (10): Diagrama General del Entorno Tecnológico Inicial — Hospital General "HG-Durán" (1.5), Diagrama General Inicial (Mermaid), Leyenda de Procedencia y Estado de Controles, Resumen de Controles Existentes vs. Inexistentes, Convención de etiquetas de datos, Diagrama Conceptual (Mermaid), Diagrama General del Entorno Tecnológico de Referencia — Hospital General "HG-Durán", Leyenda de Componentes Principales (+2 more)
+Cohesion: 0.17
+Nodes (8): Diagrama General del Entorno Tecnológico Inicial — Hospital General "HG-Durán" (1.5), Diagrama General Inicial (Mermaid), Leyenda de Procedencia y Estado de Controles, Resumen de Controles Existentes vs. Inexistentes, Convención de etiquetas de datos, Diagrama Conceptual (Mermaid), Diagrama General del Entorno Tecnológico de Referencia — Hospital General "HG-Durán", Leyenda de Componentes Principales
 
 ### Community 5 - "Entrega 02 — Seguridad Web"
 Cohesion: 0.40
@@ -75,8 +77,8 @@ Cohesion: 0.15
 Nodes (13): Diapositiva 10 — Amenazas y Perfiles de Atacantes (3.1–3.2), Diapositiva 11 — Matriz y Mapa de Calor 5×5 (3.3–3.4), Diapositiva 12 — Conclusiones y Próximos Pasos, Diapositiva 1 — Portada, Diapositiva 2 — Alcance Ético y Convención de Etiquetas, Diapositiva 3 — Agenda de la Entrega 01, Diapositiva 4 — Contexto General de "HG-Durán" (1.1–1.2), Diapositiva 5 — Inventario y Clasificación de Activos CID (1.3–1.4) (+5 more)
 
 ### Community 9 - "Guion Detallado"
-Cohesion: 0.22
-Nodes (9): `[00:00 – 00:45]` Bloque 1 — Portada *(Diapositiva 1)*, `[00:45 – 01:35]` Bloque 2 — Ética, etiquetas y agenda *(Diapositivas 2 y 3)*, `[01:35 – 02:55]` Bloque 3 — Contexto organizacional *(Diapositiva 4)*, `[02:55 – 04:15]` Bloque 4 — Activos CIA y diagrama conceptual *(Diapositivas 5 y 6)*, `[04:15 – 05:35]` Bloque 5 — Principios y estándares *(Diapositivas 7 y 8)*, `[05:35 – 06:35]` Bloque 6 — Controles y tabla relacional *(Diapositiva 9)*, `[06:35 – 08:15]` Bloque 7 — Amenazas, atacantes y matriz de riesgos *(Diapositivas 10 y 11)*, `[08:15 – 09:15]` Bloque 8 — Conclusiones y cierre *(Diapositiva 12)* (+1 more)
+Cohesion: 0.18
+Nodes (11): `[00:00 – 00:45]` Bloque 1 — Portada *(Diapositiva 1)*, `[00:45 – 01:35]` Bloque 2 — Ética, etiquetas y agenda *(Diapositivas 2 y 3)*, `[01:35 – 02:55]` Bloque 3 — Contexto organizacional *(Diapositiva 4)*, `[02:55 – 04:15]` Bloque 4 — Activos CIA y diagrama conceptual *(Diapositivas 5 y 6)*, `[04:15 – 05:35]` Bloque 5 — Principios y estándares *(Diapositivas 7 y 8)*, `[05:35 – 06:35]` Bloque 6 — Controles y tabla relacional *(Diapositiva 9)*, `[06:35 – 08:15]` Bloque 7 — Amenazas, atacantes y matriz de riesgos *(Diapositivas 10 y 11)*, `[08:15 – 09:15]` Bloque 8 — Conclusiones y cierre *(Diapositiva 12)* (+3 more)
 
 ### Community 10 - "Informe de Avance — Entrega 01: Fundamentos y Riesgos"
 Cohesion: 0.10
@@ -86,24 +88,30 @@ Nodes (21): 1.1 Selección del entorno organizacional, 1.2 Contexto general de l
 Cohesion: 0.14
 Nodes (14): 1. Datos Informativos, 2. Introducción, 3.1 Objetivo general, 3.2 Objetivos específicos, 3. Objetivos, 4.1 Escenario de aprendizaje, 4.2 Procedimiento metodológico, 4.3 Convención de etiquetado de datos (+6 more)
 
+### Community 12 - "DIAPOSITIVAS_AVANCE_01.md"
+Cohesion: 0.17
+Nodes (11): 1. Contexto y Trazabilidad de Datos, 2. Hallazgos Principales del Diagnóstico, 3. Activos de Información y Clasificación CID (1–3), 4. Arquitectura Inicial Conceptual (1.5), 5. Estándares Verificados y Controles de Bajo Costo, 6. Matriz de Riesgos 5×5 (Principales Entradas), 7. Mapa de Calor 5×5 (Ubicación de IDs), 8. Plan de Tratamiento por Horizontes (+3 more)
+
 ### Community 13 - "Registro de Procedencia de Datos — Entrega 01 (Sección 1)"
 Cohesion: 0.50
 Nodes (4): Registro de Procedencia de Datos — Entrega 01 (Sección 1), Reglas de Generación y Control Ético, Tabla 1 — Datos Públicos Verificados (🟢), Tabla 2 — Datos Generados / Ficticios (🟣)
+
+### Community 14 - "Análisis Detallado de las 9 Fases / Actividades"
+Cohesion: 0.20
+Nodes (10): 1. Caracterización del entorno organizacional y activos de información, 2. Análisis de fundamentos, modelos y estándares de seguridad informática, 3. Gestión del riesgo, amenazas y vulnerabilidades, 4. Seguridad para sistemas web, 5. Seguridad en bases de datos, 6. Seguridad en redes LAN e inalámbricas, 7. Análisis de tráfico, monitoreo y evidencias técnicas, 8. Propuesta integral de seguridad informática (+2 more)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `UNIVERSIDAD ESTATAL AMAZÓNICA (UEA)` connect `UNIVERSIDAD ESTATAL AMAZÓNICA (UEA)` to `5.2 Sección 2 — Fundamentos, modelos, estándares y controles de seguridad`, `entrega-01-fundamentos-y-riesgos/README.md`?**
-  _High betweenness centrality (0.344) - this node is a cross-community bridge._
-- **Should `Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)` be split into smaller, more focused modules?**
-  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
-- **Why does `Informe de Avance — Entrega 01: Fundamentos y Riesgos` connect `Informe de Avance — Entrega 01: Fundamentos y Riesgos` to `entrega-01-fundamentos-y-riesgos/README.md`?**
-  _High betweenness centrality (0.299) - this node is a cross-community bridge._
+  _High betweenness centrality (0.322) - this node is a cross-community bridge._
 - **Should `5.2 Sección 2 — Fundamentos, modelos, estándares y controles de seguridad` be split into smaller, more focused modules?**
   _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
-- **Why does `Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)` connect `Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)` to `entrega-01-fundamentos-y-riesgos/README.md`?**
-  _High betweenness centrality (0.254) - this node is a cross-community bridge._
-- **Should `entrega-01-fundamentos-y-riesgos/README.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.1471861471861472 - nodes in this community are weakly interconnected._
+- **Why does `Informe de Avance — Entrega 01: Fundamentos y Riesgos` connect `Informe de Avance — Entrega 01: Fundamentos y Riesgos` to `entrega-01-fundamentos-y-riesgos/README.md`?**
+  _High betweenness centrality (0.280) - this node is a cross-community bridge._
 - **Should `Informe de Avance — Entrega 01: Fundamentos y Riesgos` be split into smaller, more focused modules?**
   _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+- **Why does `Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)` connect `Guía de Prácticas #01 — Seguridad Informática (`UEA-L-UFPTI-015`)` to `entrega-01-fundamentos-y-riesgos/README.md`, `Análisis Detallado de las 9 Fases / Actividades`?**
+  _High betweenness centrality (0.237) - this node is a cross-community bridge._
+- **Should `UNIVERSIDAD ESTATAL AMAZÓNICA (UEA)` be split into smaller, more focused modules?**
+  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
