@@ -10,8 +10,8 @@ Repositorio de trabajo para el **Componente Práctico - Experimental** de la asi
 
 | Aspecto | Estado | Detalle |
 | --- | --- | --- |
-| **Fase actual** | Planificación / Estructura | Guía analizada y estructura de `entregas/` creada. **No se ha generado contenido técnico ni ejecutado actividades prácticas.** |
-| **Empresa / organización** | **Pendiente por definir** | **Aún no se ha definido la empresa real o ficticia** con la que se trabajará el caso de estudio. Esta decisión es bloqueante para iniciar la Actividad 1. |
+| **Fase actual** | Entrega 01 completada (documental) | Secciones 1, 2 y 3 elaboradas con informe, presentación, guion de video y evidencias. Entregas 02, 03 y 04 pendientes. |
+| **Empresa / organización** | **Definida (anonimizada)** | **Hospital General "HG-Durán"** — caso anonimizado basado exclusivamente en información pública del Hospital General Dr. Enrique Ortega Moreira de Durán (MSP Ecuador). Sin datos sensibles ni diagramas internos reales. |
 | **Modalidad de trabajo** | Por confirmar | La guía permite trabajo individual o grupal (máximo 3 personas). |
 | **Stack de herramientas** | Por confirmar | Se definirá según disponibilidad (simuladores, DBMS, laboratorios web y monitoreo). |
 | **Periodo / Ambiente** | Por confirmar | Campos en blanco en el PDF original; completar al elaborar el informe UEA. |
@@ -45,6 +45,15 @@ Desarrollar un esquema integral de seguridad informática que permita:
 - **Solo entornos autorizados:** Todo escaneo, captura de tráfico, prueba web o revisión de base de datos debe realizarse **estrictamente en entornos controlados, simulados, propios o con autorización expresa**. Está prohibida cualquier intervención sobre sistemas reales no autorizados.
 - **Fuentes de información:** Fuente primaria en el entorno cercano o seleccionado, y fuentes secundarias en escenarios de escritorio / virtuales.
 - **Bibliografía:** Formato **APA 7ma. Edición**. Las citas de la introducción y referencias deben tener **máximo 5 años de antigüedad** (excepciones solo en casos justificados).
+
+### Convención de etiquetas de datos (trazabilidad)
+
+| Etiqueta | Significado |
+| --- | --- |
+| 🟢 **Público verificado** | Dato confirmado en fuentes oficiales o públicas accesibles. |
+| 🟣 **Generado** | Elemento ficticio, simulado o de referencia creado para fines académicos. |
+| 🟢🟣 **Mixto** | Base pública real complementada con modelado o supuestos académicos. |
+| ⚪ **Juicio del analista** | Valoración técnica, clasificación CIA, niveles de riesgo y recomendaciones. |
 
 ---
 
@@ -225,7 +234,7 @@ El proyecto se organiza en **4 entregas parciales e incrementales** alineadas co
 
 | Entrega | Carpeta | Secciones de la guía | Estado |
 | --- | --- | --- | --- |
-| **Entrega 01** | [entrega-01-fundamentos-y-riesgos](entregas/entrega-01-fundamentos-y-riesgos/README.md) | **Actividades 1, 2 y 3** (Caracterización/activos, fundamentos/estándares y gestión del riesgo) | Pendiente (estructura lista) |
+| **Entrega 01** | [entrega-01-fundamentos-y-riesgos](entregas/entrega-01-fundamentos-y-riesgos/README.md) | **Actividades 1, 2 y 3** (Caracterización/activos, fundamentos/estándares y gestión del riesgo) | Completada (documental) |
 | **Entrega 02** | [entrega-02-seguridad-web](entregas/entrega-02-seguridad-web/README.md) | **Actividad 4** (Seguridad para sistemas web y revisión OWASP controlada) | Pendiente (estructura lista) |
 | **Entrega 03** | [entrega-03-seguridad-bases-de-datos](entregas/entrega-03-seguridad-bases-de-datos/README.md) | **Actividad 5** (Seguridad en bases de datos, privilegios, SQLi y controles avanzados) | Pendiente (estructura lista) |
 | **Entrega 04** | [entrega-04-redes-y-propuesta-final](entregas/entrega-04-redes-y-propuesta-final/README.md) | **Actividades 6, 7, 8 y 9** (Redes LAN/Wi-Fi, tráfico/monitoreo, propuesta integral e informe/video final) | Pendiente (estructura lista) |
@@ -238,10 +247,10 @@ La guía indica que las actividades se desarrollan a lo largo de las **semanas 1
 
 | Etapa | Semanas sugeridas | Bloque de entrega | Actividades | Entregables clave | Estado |
 | --- | --- | --- | --- | --- | --- |
-| **0. Definición previa** | Inicio | — | Definir **empresa real o ficticia**, modalidad (individual/grupo) y herramientas disponibles | Ficha del caso elegido y lista de herramientas | Pendiente |
-| **1. Contexto y activos** | Semanas 1–2 | Entrega 01 | Fase 1 (1.1–1.5) | Descripción organizacional, inventario CIA, diagrama inicial | Pendiente |
-| **2. Fundamentos y estándares** | Semanas 3–4 | Entrega 01 | Fase 2 (2.1–2.4) | Mapeo ISO 27001/27002/NIST, controles físicos/lógicos, tabla relacional | Pendiente |
-| **3. Gestión de riesgos** | Semanas 5–6 | Entrega 01 | Fase 3 (3.1–3.4) | Catálogo de amenazas/atacantes, matriz y priorización de riesgos | Pendiente |
+| **0. Definición previa** | Inicio | — | Definir **empresa real o ficticia**, modalidad y herramientas disponibles | Caso anonimizado **Hospital General "HG-Durán"** aprobado | Completada (empresa definida) |
+| **1. Contexto y activos** | Semanas 1–2 | Entrega 01 | Fase 1 (1.1–1.5) | Descripción organizacional, inventario CIA (21 activos), diagrama conceptual | Completada (documental) |
+| **2. Fundamentos y estándares** | Semanas 3–4 | Entrega 01 | Fase 2 (2.1–2.4) | Mapeo ISO 27001/27002/NIST/EGSI 3.0/LOPDP, controles físicos/lógicos, tabla relacional | Completada (documental) |
+| **3. Gestión de riesgos** | Semanas 5–6 | Entrega 01 | Fase 3 (3.1–3.4) | Catálogo de amenazas/atacantes, matriz 5×5 (14 riesgos), mapa de calor y horizontes 0–30d / 1–3m / 3–6m | Completada (documental) |
 | **4. Seguridad web** | Semanas 7–8 | Entrega 02 | Fase 4 (4.1–4.7) | Arquitectura web, análisis OWASP, revisión en lab controlado, capturas y controles | Pendiente |
 | **5. Seguridad en BD** | Semanas 9–10 | Entrega 03 | Fase 5 (5.1–5.6) | Diseño de roles (mínimo privilegio), controles básicos/avanzados, mitigación SQLi | Pendiente |
 | **6. Redes LAN e inalámbricas** | Semanas 11–12 | Entrega 04 | Fase 6 (6.1–6.6) | Topología simulada (VLAN, ACL, firewall), diseño Wi-Fi WPA2/WPA3, comparativa | Pendiente |
@@ -262,8 +271,5 @@ La guía indica que las actividades se desarrollan a lo largo de las **semanas 1
 
 ## Próximo Paso
 
-Antes de ejecutar cualquier actividad de la hoja de ruta:
-
-1. **Definir la empresa u organización** (real o ficticia) que servirá como caso de estudio.
-2. Confirmar la modalidad (individual o equipo de hasta 3 integrantes).
-3. Seleccionar el conjunto definitivo de herramientas y laboratorios locales disponibles.
+1. Completar los campos de portada (`Periodo Académico`, `Ambiente`, `Docente` e integrantes si es grupal) en el informe de la Entrega 01 y exportar a plantilla oficial UEA si se requiere.
+2. Confirmar el stack de herramientas locales para iniciar la **Entrega 02 — Seguridad Web (Actividad 4)**.

@@ -10,7 +10,7 @@
 - **Actividad 2 — Análisis de fundamentos, modelos y estándares de seguridad informática** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/README.md`
 - **Actividad 3 — Gestión del riesgo, amenazas y vulnerabilidades** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/README.md`
 - **Enfoque Incremental** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/README.md`
-- **Organización de esta Entrega** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/README.md`
+- **Organización de esta Entrega y Archivos Generados** (1 connections) — `entregas/entrega-01-fundamentos-y-riesgos/README.md`
 
 ## Relationships
 

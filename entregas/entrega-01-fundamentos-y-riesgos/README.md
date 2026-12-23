@@ -1,6 +1,6 @@
 # Entrega 01 — Fundamentos y Riesgos
 
-> **Estado:** Pendiente — Estructura creada. Sin contenido técnico aún (**empresa real o ficticia pendiente por definir**).  
+> **Estado:** Completada (documental) — Secciones 1, 2 y 3 redactadas para el caso anonimizado **Hospital General "HG-Durán"** con etiquetas de trazabilidad (🟢 / 🟣 / 🟢🟣 / ⚪). Sin escaneos ni pruebas activas.  
 > **Tipo:** Entrega parcial incremental (Bloque 1 de 4).  
 > **Referencia base:** [Guía de Prácticas #01](../../guia/Guia_Practicas_01_Seguridad_Informatica.pdf)
 
@@ -27,14 +27,22 @@ Esta entrega abarca las **Actividades 1, 2 y 3** de la guía:
 - **3.3** Matriz básica de riesgos (activo afectado, amenaza, vulnerabilidad, probabilidad, impacto, nivel de riesgo y medida de tratamiento).
 - **3.4** Priorización de riesgos (atención inmediata vs. controles preventivos, correctivos o de monitoreo).
 
-## Organización de esta Entrega
+## Organización de esta Entrega y Archivos Generados
 
-| Carpeta | Propósito |
-| --- | --- |
-| `documento/` | Informe de avance en formato UEA (introducción inicial con citas ≤ 5 años, desarrollo de Fases 1–3, resultados y conclusiones parciales, bibliografía APA 7). |
-| `presentacion/` | Diapositivas de apoyo para la exposición de este bloque. |
-| `guion-video/` | Guion cronometrado para la grabación del video de avance. |
-| `evidencias/` | Diagrama general del entorno, inventario de activos, tabla relacional, matriz de riesgos y demás anexos/capturas. |
+| Carpeta | Archivo | Propósito |
+| --- | --- | --- |
+| `documento/` | [INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) | **Informe formal oficial UEA:** datos informativos, introducción (APA 7 ≤ 5 años), objetivos, desarrollo (con etiquetado), resultados (Secciones 1–3), conclusiones parciales, bibliografía y anexos enlazados. |
+| `documento/` | [informe-entrega-01.md](documento/informe-entrega-01.md) | Borrador de trabajo previo (conservado como respaldo). |
+| `presentacion/` | [DIAPOSITIVAS_AVANCE_01.md](presentacion/DIAPOSITIVAS_AVANCE_01.md) | **Presentación Marp (16:9, 10 diapositivas):** portada, contexto/procedencia, hallazgos, activos CID, arquitectura, estándares, matriz 5×5, mapa de calor, plan de tratamiento y conclusiones. |
+| `presentacion/` | [presentacion-entrega-01.md](presentacion/presentacion-entrega-01.md) | Guion de apoyo extendido (12 diapositivas, borrador previo). |
+| `guion-video/` | [guion-video-entrega-01.md](guion-video/guion-video-entrega-01.md) | Guion cronometrado (`08:30–09:30 min`) para la grabación del video de avance. |
+| `evidencias/` | [03_diagrama_general_entorno_inicial.md](evidencias/03_diagrama_general_entorno_inicial.md) | Diagrama general inicial (Mermaid) con controles existentes vs. inexistentes, leyenda 🟢/🟣 y aviso académico (1.5). |
+| `evidencias/` | [03_diagrama_general_entorno_inicial.drawio](evidencias/03_diagrama_general_entorno_inicial.drawio) | Versión editable en Draw.io del diagrama general inicial (1.5). |
+| `evidencias/` | [diagrama-entorno-tecnologico.md](evidencias/diagrama-entorno-tecnologico.md) | Diagrama conceptual de referencia objetivo (con controles propuestos). |
+| `evidencias/` | [inventario-activos-cia.csv](evidencias/inventario-activos-cia.csv) | Inventario de 21 activos (9 categorías) en escala CID 1–3, total, criticidad, justificación y `Origen del dato` (`🟢`/`🟣`/`🟢🟣`) (1.3–1.4). |
+| `evidencias/` | [05_registro_procedencia_datos.md](evidencias/05_registro_procedencia_datos.md) | Registro de procedencia: tabla de datos públicos (con fuente), tabla de datos generados (con plausibilidad) y reglas de generación. |
+| `evidencias/` | [tabla-relacional-controles.csv](evidencias/tabla-relacional-controles.csv) | Tabla relacional de 12 entradas: activo, amenaza, vulnerabilidad, impacto, control (`ISO 27002:2022` / `CIS v8 IG1`), `NIST CSF 2.0` y origen (2.4). |
+| `evidencias/` | [matriz-riesgos.csv](evidencias/matriz-riesgos.csv) | Matriz 5×5 de 14 riesgos (`R-01`–`R-14`, `Crítico 16–25 / Alto 10–15 / Moderado 5–9 / Bajo 1–4`), tratamiento, plazo y origen (3.3–3.4). |
 
 ## Enfoque Incremental
 
