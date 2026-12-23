@@ -14,7 +14,7 @@
 | **Institución** | Universidad Estatal Amazónica (UEA) |
 | **Carrera** | Ingeniería en Tecnologías de la Información |
 | **Unidad de Organización Curricular** | Profesional |
-| **Campo de estudio** | Profesional |
+| **Campo de estudio** | Profesionalizante |
 | **Asignatura** | Seguridad Informática - UEA-L-UFPTI-015-A |
 | **N.° de Práctica / Unidad** | Práctica N.° 1 — Entrega Parcial 01 |
 | **Tipo de práctica** | Prácticas experimentales de escritorio |

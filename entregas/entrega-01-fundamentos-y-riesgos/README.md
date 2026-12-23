@@ -35,7 +35,8 @@ Esta entrega abarca las **Actividades 1, 2 y 3** de la guía:
 
 | Carpeta | Archivo | Propósito |
 | --- | --- | --- |
-| `documento/` | [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | **Informe en PDF** para la entrega (generado desde el archivo Markdown). |
+| `documento/` | [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) | **Informe en el formato del docente** (portada UEA y plantilla de prácticas), editable en Word. |
+| `documento/` | [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | **Informe en PDF** para la entrega (exportado desde el Word). |
 | `evidencias/` | [04_tablas_controles_y_matriz_riesgos.md](evidencias/04_tablas_controles_y_matriz_riesgos.md) | Tabla relacional, justificación de controles, matriz 5×5 justificada, mapa de calor y priorización. |
 | `documento/` | [INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) | **Informe formal oficial UEA:** datos informativos, introducción (APA 7 ≤ 5 años), objetivos, desarrollo (con etiquetado), resultados (Secciones 1–3), conclusiones parciales, bibliografía y anexos enlazados. |
 | `presentacion/` | [DIAPOSITIVAS_AVANCE_01.pdf](presentacion/DIAPOSITIVAS_AVANCE_01.pdf) | **Diapositivas en PDF** para la entrega. |
